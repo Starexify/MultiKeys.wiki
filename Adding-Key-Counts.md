@@ -23,7 +23,6 @@ class TutorialSong extends ScriptedSong {
 **Key Points:**
 
 - This method has the highest priority and will override other methods
-- Key count must be between 1-9 (defaults to 4 if outside this range)
 - Can be modified with scripts if needed
 
 ## Song Metadata
