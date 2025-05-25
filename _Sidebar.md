@@ -9,25 +9,23 @@
 
 <ul>
   <li>
-    <h3><a href="#scriptedsong-class-code">ScriptedSong Class Code</a></h3>
+    <h3><a href="https://github.com/Starexify/MultiKeys/wiki/Adding-Key-Counts#scriptedsong-class-code">ScriptedSong Class Code</a></h3>
     <span class="priority-badge">Highest Priority</span>
   </li>
   <li>
-    <h3><a href="#song-metadata">Song Metadata</a></h3>
+    <h3><a href="https://github.com/Starexify/MultiKeys/wiki/Adding-Key-Counts#song-metadata">Song Metadata</a></h3>
     <ul>
-      <li><h4><a href="#direct-metadata-modification">Direct Metadata Modification</a></h4></li>
-      <li><h4><a href="#json-patch-method-recommended">JSON Patch Method</a></h4> <em>(Recommended)</em></li>
+      <li><h4><a href="https://github.com/Starexify/MultiKeys/wiki/Adding-Key-Counts#direct-metadata-modification">Direct Metadata Modification</a></h4></li>
     </ul>
   </li>
   <li>
-    <h3><a href="#song-multimeta">Song MultiMeta</a></h3>
-    <span class="priority-badge">Simplest Method</span>
+    <h3><a href="https://github.com/Starexify/MultiKeys/wiki/Adding-Key-Counts#song-multimeta">Song MultiMeta</a> (Recommended)</h3>
   </li>
 </ul>
 
 <h3>Additional Resources</h3>
 <ul>
-  <li><a href="#priority-order">Priority Order</a></li>
-  <li><a href="#file-naming-conventions">File Naming Conventions</a></li>
-  <li><a href="#important-notes">Important Notes</a></li>
+  <li><a href="https://github.com/Starexify/MultiKeys/wiki/Adding-Key-Counts#priority-order">Priority Order</a></li>
+  <li><a href="https://github.com/Starexify/MultiKeys/wiki/Adding-Key-Counts#file-naming-conventions">File Naming Conventions</a></li>
+  <li><a href="https://github.com/Starexify/MultiKeys/wiki/Adding-Key-Counts#important-notes">Important Notes</a></li>
 </ul>
