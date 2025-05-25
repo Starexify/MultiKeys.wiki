@@ -37,7 +37,7 @@ Add a `"keyCounts"` field within the `"playData"` field of your song's metadata:
 ### JSON Patch Method (Recommended)
 Use this method when the song metadata already exists to avoid overwriting existing data.
 
-Create a file at _merge/data/songs/<songID>/<songID>-metadata.json:
+Create a file at `_merge/data/songs/<songID>/<songID>-metadata.json`:
 ```json
 [
   { "op": "add", "path": "/playData/keyCounts", "value": { "easy": 5, "normal": 6, "hard": 7 } }
