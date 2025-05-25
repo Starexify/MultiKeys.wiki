@@ -2,13 +2,11 @@ There are 3 methods for adding key counts to songs with MultiKeys, listed in ord
 
 1. [ScriptedSong Class Code](https://github.com/Starexify/MultiKeys/wiki/_new#scriptedsong-class-code) (Highest Priority)
 2. [Song Metadata](https://github.com/Starexify/MultiKeys/wiki/Adding-Key-Counts/_edit#song-metadata) (Medium Priority)
-   * [Direct Metadata Modification](https://github.com/Starexify/MultiKeys/wiki/Adding-Key-Counts/_edit#direct-metadata-modification)
-   * [JSON Patch Method](https://github.com/Starexify/MultiKeys/wiki/Adding-Key-Counts/_edit#json-patch-method-recommended)
 3. [Song MultiMeta](https://github.com/Starexify/MultiKeys/wiki/_new#song-multimeta) (Lowest Priority)
 
 ## ScriptedSong Class code
 
-For adding key counts to a `ScriptedSong`, create a `setupMultikey()` function:
+For adding key counts to a `ScriptedSong`, create a `setupMultikey()` function, for example:
 ```haxe
 class TutorialSong extends ScriptedSong {
     function new() {
