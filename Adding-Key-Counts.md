@@ -76,6 +76,22 @@ Create a file at data/songs/<songID>/<songID>-multidata.json:
 - Supports multiple variations
 - Easy to manage and modify
 
+---
+
+## File Naming Conventions
+
+**Metadata Files:**
+- Direct: `data/songs/<songID>/<songID>-metadata.json`
+- JSON Patch: `_merge/data/songs/<songID>/<songID>-metadata.json`
+
+**MultiMeta Files:**
+- `data/songs/<songID>/<songID>-multidata.json`
+
+**ScriptedSong Files:**
+- `data/songs/<songID>/<SongName>Song.hx`
+
+---
+
 # Important Notes
 
 - **Key Count Range:** Only 1-9 keys are supported. Values outside this range default to 4 keys
