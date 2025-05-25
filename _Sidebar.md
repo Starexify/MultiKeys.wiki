@@ -6,16 +6,15 @@
 </details>
 
 <h2>Quick Navigation</h2>
-
 <ul>
   <li>
     <h3><a href="https://github.com/Starexify/MultiKeys/wiki/Adding-Key-Counts#scriptedsong-class-code">ScriptedSong Class Code</a></h3>
-    <span class="priority-badge">Highest Priority</span>
   </li>
   <li>
     <h3><a href="https://github.com/Starexify/MultiKeys/wiki/Adding-Key-Counts#song-metadata">Song Metadata</a></h3>
     <ul>
       <li><h4><a href="https://github.com/Starexify/MultiKeys/wiki/Adding-Key-Counts#direct-metadata-modification">Direct Metadata Modification</a></h4></li>
+      <li><h4><a href="https://github.com/Starexify/MultiKeys/wiki/Adding-Key-Counts#json-patch-method-recommended">JSON Patch Method</a></h4></li>
     </ul>
   </li>
   <li>
