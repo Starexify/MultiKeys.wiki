@@ -11,7 +11,7 @@
     </ul>
   </li>
   <li>
-    <h3><a href="https://github.com/Starexify/MultiKeys/wiki/Adding-Key-Counts#song-multimeta">Song MultiMeta</a> (Recommended)</h3>
+    <h3><a href="https://github.com/Starexify/MultiKeys/wiki/Adding-Key-Counts#song-multimeta">Song MultiMeta</a></h3>
   </li>
 </ul>
 
