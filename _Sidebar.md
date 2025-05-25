@@ -17,7 +17,6 @@
 
 <h3>Additional Resources</h3>
 <ul>
-  <li><a href="https://github.com/Starexify/MultiKeys/wiki/Adding-Key-Counts#priority-order">Priority Order</a></li>
   <li><a href="https://github.com/Starexify/MultiKeys/wiki/Adding-Key-Counts#file-naming-conventions">File Naming Conventions</a></li>
   <li><a href="https://github.com/Starexify/MultiKeys/wiki/Adding-Key-Counts#important-notes">Important Notes</a></li>
 </ul>
