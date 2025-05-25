@@ -20,11 +20,6 @@ class TutorialSong extends ScriptedSong {
 }
 ```
 
-**Key Points:**
-
-- This method has the highest priority and will override other methods
-- Can be modified with scripts if needed
-
 ## Song Metadata
 There are two approaches for modifying song metadata:
 
