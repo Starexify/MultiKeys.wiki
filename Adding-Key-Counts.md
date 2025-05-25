@@ -52,7 +52,7 @@ For more details on JSON Patch, see the [official documentation](https://funkinc
 
 This is the simplest method and allows you to create a separate file alongside the metadata.
 
-Create a file at data/songs/<songID>/<songID>-multidata.json:
+Create a file at `data/songs/<songID>/<songID>-multidata.json`:
 ```json
 {
   "keyCounts": {
