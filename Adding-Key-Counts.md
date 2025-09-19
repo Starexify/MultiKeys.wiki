@@ -1,7 +1,7 @@
 There are 3 methods for adding key counts to songs with MultiKeys, listed in order of priority:
 
 1. [ScriptedSong Class Code](https://github.com/Starexify/MultiKeys/wiki/Adding-Key-Counts#scriptedsong-class-code) (Highest Priority)
-2. [Song Metadata](https://github.com/Starexify/MultiKeys/wiki/Adding-Key-Counts/_edit#song-metadata) (Medium Priority)
+2. [Song Metadata](https://github.com/Starexify/MultiKeys/wiki/Adding-Key-Counts#song-metadata) (Medium Priority)
 3. [Song MultiMeta](https://github.com/Starexify/MultiKeys/wiki/_new#song-multimeta) (Lowest Priority)
 
 ## ScriptedSong Class code
